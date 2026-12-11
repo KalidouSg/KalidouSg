@@ -1,51 +1,60 @@
-<!-- Hero Banner with Custom Typography & Sub-header -->
+<!-- 1. ANIMATION: Fluid Waving Gradient Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,50:1E1B4B,100:090D16&height=220&section=header&text=KALIDOU%20SG&fontSize=58&fontColor=F8FAFC&fontAlignY=42&desc=Software%20Developer%20%7C%20Creative%20Technologist%20%7C%20Builder&descAlignY=66&descSize=16&descColor=38BDF8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:4F46E5,80:7C3AED,100:06B6D4&height=230&section=header&text=KALIDOU%20SG&fontSize=60&fontColor=F8FAFC&animation=twinkling&fontAlignY=38&desc=Developer%20%E2%9A%A1%20Creative%20Builder%20%E2%9A%A1%20Problem%20Solver&descAlignY=58&descSize=16&descColor=38BDF8" width="100%" />
 </div>
 
-<!-- Live Typing Status Line -->
+<!-- 2. ANIMATION: Live Interactive CLI Typing Effect -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Kalidou+%7C+Full-Stack+%26+Software+Builder;%24+status+%E2%86%92+Shipping+clean+code+%26+learning+daily;%24+stack+%E2%86%92+Python+%E2%80%A2+JavaScript+%E2%80%A2+Modern+Web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%E2%9D%AF_Initializing+KalidouSg+environment...+%5BOK%5D;%E2%9D%AF_Building+clean%2C+scalable+%26+modern+software;%E2%9D%AF_Exploring+Full-Stack+Web%2C+APIs+%26+Creative+Tech;%E2%9D%AF_Status%3A+Ready+to+collaborate+%26+ship+code" alt="Animated Typing Terminal" />
   </a>
 </div>
 
-<!-- Sleek Pill Badges -->
+<!-- Sleek Status & Live Counter Pills -->
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=KalidouSg&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/KalidouSg?tab=followers">
     <img src="https://img.shields.io/github/followers/KalidouSg?label=FOLLOWERS&style=for-the-badge&color=0284C7" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-10B981?style=for-the-badge" alt="Open to Collab" />
+  <img src="https://img.shields.io/badge/MODE-BUILDING_THE_FUTURE-10B981?style=for-the-badge" alt="Mode" />
 </div>
 
 <br/>
 
-<!-- Bento Row 1: Simulated Terminal Bio + Tech Matrix -->
+<!-- 3. ANIMATION: Glowing Neon Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Neon Divider" />
+</div>
+
+<br/>
+
+<!-- Bento Row 1: Interactive Terminal Card + Tech Stack Matrix -->
 <table>
   <tr>
     <td width="54%" valign="top">
-      <p><b><code>~/kalidou/about.sh</code></b></p>
+      <p><b><code>❯ ~/kalidou/profile.sh</code></b></p>
       <pre lang="bash">
-#!/bin/bash
-NAME="Kalidou"
-ROLE="Developer & Problem Solver"
-FOCUS=("Clean Architecture" "Web Apps" "Automation")
-MINDSET="Build fast, break nothing, learn everything."
+#!/usr/bin/env bash
+const developer = {
+  name: "Kalidou",
+  handle: "@KalidouSg",
+  focus: ["Full-Stack", "Clean UI", "Automation"],
+  currentGoal: "Turning bold ideas into live repos"
+};
 
-echo "Welcome to my corner of GitHub!"
+./launch --mode=creative
       </pre>
       <sub>
-        ⚡ Passionate about turning complex problems into intuitive, reliable software. Currently expanding my open-source footprint and engineering toolkit.
+        🚀 <b>Always shipping:</b> Obsessed with clean architecture, snappy user interfaces, and continuous learning.
       </sub>
     </td>
     <td width="46%" valign="top">
-      <p><b><code>~/kalidou/tech-stack</code></b></p>
+      <p><b><code>❯ ~/kalidou/arsenal.json</code></b></p>
       <div align="center">
         <br/>
-        <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,git,github,vscode,linux,figma&perline=4" alt="Tech Stack" />
+        <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,git,github,vscode,linux,figma&perline=4" alt="Tech Arsenal" />
         <br/><br/>
-        <sub><b>Languages • Frameworks • Design • Tools</b></sub>
+        <sub><b>Core Languages • Frameworks • Design • DevTools</b></sub>
       </div>
     </td>
   </tr>
@@ -53,8 +62,9 @@ echo "Welcome to my corner of GitHub!"
 
 <br/>
 
-<!-- Bento Row 2: Telemetry & Streak Dashboard -->
+<!-- Bento Row 2: Live Telemetry Dashboard -->
 <div align="center">
+  <h3>⚡ Live GitHub Telemetry</h3>
   <table>
     <tr>
       <td align="center" width="50%">
@@ -74,10 +84,22 @@ echo "Welcome to my corner of GitHub!"
 
 <br/>
 
+<!-- 4. ANIMATION: Contribution Snake (Requires 1-minute GitHub Action setup below) -->
+<div align="center">
+  <h3>🐍 Contribution Grid Animation</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KalidouSg/KalidouSg/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KalidouSg/KalidouSg/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/KalidouSg/KalidouSg/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
 <!-- Dynamic Live Repository Cards -->
 <div align="center">
-  <h3>📌 Featured Repositories</h3>
-  <sub><i>Replace <code>REPO_NAME_1</code> and <code>REPO_NAME_2</code> below with your 2 exact repo names for live auto-updating cards</i></sub>
+  <h3>📌 Featured Builds</h3>
+  <sub><i>Swap <code>repo=KalidouSg</code> below with your 2 exact repo names for live auto-updating cards</i></sub>
   <br/><br/>
   <table>
     <tr>
@@ -97,9 +119,16 @@ echo "Welcome to my corner of GitHub!"
 
 <br/>
 
-<!-- Full-Width Activity Wave -->
+<!-- 5. ANIMATION: Live Activity Pulse Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KalidouSg&bg_color=0D1117&color=A78BFA&line=7C3AED&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Telemetry" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KalidouSg&bg_color=0D1117&color=A78BFA&line=7C3AED&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Pulse" width="100%" alt="Activity Graph" />
+</div>
+
+<br/>
+
+<!-- Animated Neon Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Neon Divider" />
 </div>
 
 <br/>
@@ -109,7 +138,7 @@ echo "Welcome to my corner of GitHub!"
   <a href="https://github.com/KalidouSg">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
   </a>
-  <!-- Uncomment and add your handles when ready -->
+  <!-- Uncomment and replace with your handles when ready -->
   <!--
   <a href="https://linkedin.com/in/YOUR_HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
@@ -123,5 +152,5 @@ echo "Welcome to my corner of GitHub!"
   -->
 </div>
 
-<!-- Sleek Bottom Divider -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:7C3AED,100:38BDF8&height=90&section=footer" width="100%" />
+<!-- Animated Waving Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:7C3AED,100:38BDF8&height=100&section=footer" width="100%" />
