@@ -1,84 +1,129 @@
-<!-- Typing SVG Header -->
+<!-- Animated Gradient Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=200&section=header&text=KALIDOU&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
+</div>
+
+<!-- Dynamic Typing Terminal -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Kalidou+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!;Building%2C+Learning+%26+Exploring+Tech" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%3E+Initializing+KalidouSg.profile...;%3E+Crafting+clean+code+%26+modern+experiences;%3E+Exploring+AI%2C+Web+Dev+%26+Software+Architecture" alt="Typing SVG" />
   </a>
 </div>
 
-<!-- Profile Views & Badges -->
+<!-- Minimalist Status Bar -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=KalidouSg&label=Profile%20views&color=0e75b6&style=flat-square" alt="KalidouSg" />
+  <img src="https://komarev.com/ghpvc/?username=KalidouSg&label=VIEWS&color=6366F1&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/KalidouSg?tab=followers">
-    <img src="https://img.shields.io/github/followers/KalidouSg?label=Follow&style=flat-square&color=2ea043" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/KalidouSg?label=FOLLOWERS&style=for-the-badge&color=06B6D4" alt="Followers" />
   </a>
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-10B981?style=for-the-badge" alt="Status" />
 </div>
 
 <br/>
 
-### 🚀 About Me
-I’m **Kalidou**, a developer and tech enthusiast passionate about building clean, practical software and continuously leveling up my engineering skills.
+<!-- Bento Grid: Profile Card + Terminal Bio -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <code>whoami</code></h3>
+      <p>
+        Hey, I'm <b>Kalidou</b>. I turn ideas into functional, well-structured software. Focused on writing maintainable code, mastering modern tech stacks, and shipping projects that make an impact.
+      </p>
+      <ul>
+        <li>🔭 <b>Focus:</b> Full-Stack & Software Engineering</li>
+        <li>🌱 <b>Exploring:</b> Modern Web, APIs & Automation</li>
+        <li>🎯 <b>Goal:</b> Building scalable, real-world solutions</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 <code>stack.json</code></h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nodejs,git,github,vscode,linux&perline=6" alt="Tech Stack Icons" />
+      </p>
+      <p>
+        <sub><i>Core languages, frameworks, and daily development environment.</i></sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- 🔭 **Currently working on:** Personal projects and expanding my public repositories
-- 🌱 **Currently learning:** Full-stack development, modern frameworks, and system design
-- 💡 **Interests:** Problem-solving, clean UI/UX, and open-source collaboration
-- ⚡ **Fun fact:** Every great developer starts with their first few commits—watch this space grow!
+<br/>
 
----
-
-### 🛠️ Tech Stack & Tools
-*(Customize these badges to match the languages and tools you use)*
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</div>
-
----
-
-### 📊 GitHub Analytics
-
+<!-- Bento Grid: GitHub Telemetry -->
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=KalidouSg&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2EA043&icon_color=2EA043" alt="Kalidou's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KalidouSg&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2EA043" alt="Top Languages" />
+  <h3>📊 System Telemetry</h3>
+  <table>
+    <tr>
+      <td align="center">
+        <img height="175em" src="https://github-readme-stats.vercel.app/api?username=KalidouSg&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=6366F1&text_color=E2E8F0&ring_color=06B6D4" alt="GitHub Stats" />
+      </td>
+      <td align="center">
+        <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KalidouSg&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KalidouSg&hide_border=true&background=0F172A&ring=6366F1&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 </div>
 
+<br/>
+
+<!-- Featured Work Cards -->
+### 🚀 Featured Builds
+*(Swap the links and titles below with your actual repositories)*
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/KalidouSg">
+        <b>◆ Project Alpha</b>
+      </a>
+      <br/>
+      <sub>A modern application built for speed and clean architecture.</sub>
+      <br/><br/>
+      <code>Python</code> <code>API</code> <code>Automation</code>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/KalidouSg">
+        <b>◆ Project Beta</b>
+      </a>
+      <br/>
+      <sub>Responsive web interface designed with modern UI/UX principles.</sub>
+      <br/><br/>
+      <code>JavaScript</code> <code>HTML/CSS</code> <code>UI</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KalidouSg&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" alt="GitHub Streak" />
+  <h3>📈 Contribution Pulse</h3>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KalidouSg&bg_color=0F172A&color=38BDF8&line=6366F1&point=06B6D4&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
----
+<br/>
 
-### 📌 Featured Projects
-*(Replace the links below with your 2 repositories so visitors can jump straight into your code)*
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[Project One](https://github.com/KalidouSg)** | Brief one-line description of what this repository does. | `Python` / `JS` |
-| **[Project Two](https://github.com/KalidouSg)** | Brief one-line description of your second repository. | `HTML` / `CSS` |
-
----
-
-### 📫 Connect With Me
-<div align="left">
+<!-- Social Dock -->
+<div align="center">
+  <h3>🌐 Connect</h3>
   <a href="https://github.com/KalidouSg">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
-  <!-- Uncomment and add your links below when ready -->
+  <!-- Uncomment and replace with your links -->
   <!--
-  <a href="https://linkedin.com/in/YOUR-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/YOUR_HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://x.com/YOUR_HANDLE">
+    <img src="https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   -->
 </div>
 
-<br/>
-
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2EA043&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0F172A&height=100&section=footer" width="100%" />
